@@ -6,5 +6,5 @@ import java.util.Optional;
 
 @FunctionalInterface
 public interface GetClientUseCase {
-    Optional<ClientDTO> findById(Long code);
+    Optional<ClientDTO> execute(Long code);
 }

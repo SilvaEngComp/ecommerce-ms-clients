@@ -5,5 +5,5 @@ import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
 
 @FunctionalInterface
 public interface CreateClientUseCase {
-    ClientDTO save(ClientRequest request);
+    ClientDTO execute(ClientRequest request);
 }
