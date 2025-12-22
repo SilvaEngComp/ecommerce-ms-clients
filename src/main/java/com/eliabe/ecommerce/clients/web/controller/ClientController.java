@@ -6,22 +6,29 @@ import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
 import com.eliabe.ecommerce.clients.web.swagger.ClientSwaggerController;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.validation.annotation.Validated;
+import org.springframework.web.bind.annotation.*;
 
 import javax.swing.text.html.Option;
 import java.util.Optional;
 
+@RestController
 @RequiredArgsConstructor
-
+@RequestMapping("clients")
+@Validated
 public class ClientController implements ClientSwaggerController {
     private final ClientService service;
+
+
     @Override
+    @PostMapping
     public ResponseEntity<ClientDTO> save(ClientRequest request) {
         return ResponseEntity.ok(service.execute(request));
     }
 
+
     @Override
+    @GetMapping("/{code}")
     public ResponseEntity<ClientDTO> findByCode(Long code) {
         return service.execute(code)
                 .map(ResponseEntity::ok)
