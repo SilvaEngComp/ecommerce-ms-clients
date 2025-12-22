@@ -12,7 +12,6 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 public class ClientRequest {
-    private Long code;
     @NotBlank(message = "Client name can not be empty")
     @NotNull(message = "Client name can not be empty")
     private String name;

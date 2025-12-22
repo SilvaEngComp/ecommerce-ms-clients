@@ -1,8 +1,11 @@
 package com.eliabe.ecommerce.clients.application.ports.output;
 
-import com.eliabe.ecommerce.clients.domain.model.Client;
+import com.eliabe.ecommerce.clients.web.dto.ClientDTO;
 import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
 
+import java.util.Optional;
+
 public interface ClientOutputPort {
-    Client save(ClientRequest request);
+    ClientDTO save(ClientRequest request);
+    Optional<ClientDTO> findByCode(Long code);
 }
