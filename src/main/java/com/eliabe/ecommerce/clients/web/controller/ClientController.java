@@ -9,7 +9,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
-import javax.swing.text.html.Option;
+import java.util.List;
 import java.util.Optional;
 
 @RestController
@@ -33,5 +33,10 @@ public class ClientController implements ClientSwaggerController {
         return service.execute(code)
                 .map(ResponseEntity::ok)
                 .orElseGet(()->ResponseEntity.notFound().build());
+    }
+
+    @GetMapping
+    public ResponseEntity<List<ClientDTO>> findAllClients(){
+        return Optional.ofNullable(this.service.execute()).map(ResponseEntity::ok).orElseGet(()->ResponseEntity.notFound().build());
     }
 }

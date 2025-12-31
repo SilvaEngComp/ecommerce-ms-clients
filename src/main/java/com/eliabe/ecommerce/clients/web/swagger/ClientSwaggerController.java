@@ -2,12 +2,10 @@ package com.eliabe.ecommerce.clients.web.swagger;
 
 import com.eliabe.ecommerce.clients.web.dto.ClientDTO;
 import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
-import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
-
+import java.util.List;
 
 
 public interface ClientSwaggerController {
@@ -17,4 +15,6 @@ public interface ClientSwaggerController {
 
 
     public ResponseEntity<ClientDTO> findByCode(@PathVariable Long code);
+
+    public ResponseEntity<List<ClientDTO>> findAllClients();
 }

@@ -3,13 +3,13 @@ package com.eliabe.ecommerce.clients.infrastructore.adapter.persistence;
 
 import com.eliabe.ecommerce.clients.application.ports.output.ClientOutputPort;
 import com.eliabe.ecommerce.clients.domain.mapper.ClientMapper;
-import com.eliabe.ecommerce.clients.infrastructore.adapter.persistence.entity.ClientEntity;
 import com.eliabe.ecommerce.clients.infrastructore.adapter.persistence.repository.ClientRepository;
 import com.eliabe.ecommerce.clients.web.dto.ClientDTO;
 import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
+import java.util.List;
 import java.util.Optional;
 
 @Component
@@ -30,5 +30,10 @@ public class PostgresClientReposistory implements ClientOutputPort {
     @Override
     public Optional<ClientDTO> findByCode(Long code) {
         return repository.findById(code).map(mapper::toDto);
+    }
+
+    @Override
+    public List<ClientDTO> findAll() {
+        return repository.findAll().stream().map(mapper::toDto).toList();
     }
 }
