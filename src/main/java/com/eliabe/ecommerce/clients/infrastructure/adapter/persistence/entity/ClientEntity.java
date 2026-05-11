@@ -1,4 +1,4 @@
-package com.eliabe.ecommerce.clients.infrastructore.adapter.persistence.entity;
+package com.eliabe.ecommerce.clients.infrastructure.adapter.persistence.entity;
 
 import jakarta.persistence.*;
 import lombok.Data;

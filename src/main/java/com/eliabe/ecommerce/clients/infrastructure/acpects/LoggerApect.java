@@ -1,5 +1,5 @@
 
-package com.eliabe.ecommerce.clients.infrastructore.acpects;
+package com.eliabe.ecommerce.clients.infrastructure.acpects;
 
 import org.aspectj.lang.JoinPoint;
 import org.aspectj.lang.ProceedingJoinPoint;

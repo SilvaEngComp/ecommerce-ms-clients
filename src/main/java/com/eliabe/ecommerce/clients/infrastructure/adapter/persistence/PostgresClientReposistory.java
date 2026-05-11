@@ -1,9 +1,9 @@
-package com.eliabe.ecommerce.clients.infrastructore.adapter.persistence;
+package com.eliabe.ecommerce.clients.infrastructure.adapter.persistence;
 
 
 import com.eliabe.ecommerce.clients.application.ports.output.ClientOutputPort;
 import com.eliabe.ecommerce.clients.domain.mapper.ClientMapper;
-import com.eliabe.ecommerce.clients.infrastructore.adapter.persistence.repository.ClientRepository;
+import com.eliabe.ecommerce.clients.infrastructure.adapter.persistence.repository.ClientRepository;
 import com.eliabe.ecommerce.clients.web.dto.ClientDTO;
 import com.eliabe.ecommerce.clients.web.dto.ClientRequest;
 import lombok.RequiredArgsConstructor;
