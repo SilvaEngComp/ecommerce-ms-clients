@@ -93,9 +93,9 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    Application["Client application"] -->|Create, get or list clients| Clients["Clients service"]
-    Orders["Orders service"] -->|Get client by code| Clients
-    Clients -->|Save or retrieve profiles| Database[("PostgreSQL<br/>ecommerceclients")]
+    Application["Client application"] -->|1. Create, get or list clients| Clients["Clients service"]
+    Orders["Orders service"] -->|3. Get client by code| Clients
+    Clients -->|2. Save or retrieve profiles| Database[("PostgreSQL<br/>ecommerceclients")]
 ```
 
 ### Service internals
